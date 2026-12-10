@@ -1,0 +1,8 @@
+/faces/
+/embeddings.pkl
+/attendance.csv
+__pycache__/
+graphify-out/
+.venv/
+venv/
+.streamlit/secrets.toml

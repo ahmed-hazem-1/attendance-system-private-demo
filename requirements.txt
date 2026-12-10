@@ -1,0 +1,6 @@
+insightface
+numpy<2
+opencv-python
+pyarrow<21
+streamlit
+streamlit-webrtc
